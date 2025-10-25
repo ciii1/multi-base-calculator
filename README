@@ -1,0 +1,4 @@
+This script is able to perform addition or subtraction of two values from various base systems while tackling overflow problems. See the comments inside the script_commented.py for further details.
+It uses a method unoptimized for production use. Only use this script for educational purpose as what the intention is from the beginning.
+
+Cheers!
